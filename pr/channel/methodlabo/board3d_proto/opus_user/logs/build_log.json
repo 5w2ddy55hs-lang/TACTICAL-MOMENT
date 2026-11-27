@@ -1,0 +1,135 @@
+{
+ "warnings": [
+  "player GLB not found: /home/user/TACTICAL-MOMENT/3d-match-review-20261119/motion_trial/motion/delivery/TM_H31_Player_Rigged.glb -> using stand-in /home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/standin/TM_STANDIN_Player_Rigged.glb"
+ ],
+ "using_standin": true,
+ "pitch_texture": {
+  "path": "textures/pitch_1to10.png",
+  "size": [
+   3300,
+   2280
+  ],
+  "seconds": 5.6
+ },
+ "glb": {
+  "path": "/home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/standin/TM_STANDIN_Player_Rigged.glb",
+  "bones": 21,
+  "actions": 5,
+  "meshes": [
+   "StandinBody"
+  ]
+ },
+ "pose_candidates": [
+  {
+   "action": "Idle_Stand_Breathe",
+   "score": 0.1851,
+   "frame": 20.0,
+   "spread_over_h": 0.332,
+   "h_ratio": 0.998,
+   "motion": 0.0015,
+   "name_term": -0.15
+  },
+  {
+   "action": "Run_Cycle",
+   "score": 0.9052,
+   "frame": 1.25,
+   "spread_over_h": 0.344,
+   "h_ratio": 0.971,
+   "motion": 0.1306,
+   "name_term": 0.3
+  },
+  {
+   "action": "Kick_Shot_R",
+   "score": 1.0151,
+   "frame": 37.5,
+   "spread_over_h": 0.523,
+   "h_ratio": 0.993,
+   "motion": 0.0962,
+   "name_term": 0.3
+  },
+  {
+   "action": "Celebrate_ArmsUp",
+   "score": 1.0786,
+   "frame": 19.375,
+   "spread_over_h": 0.365,
+   "h_ratio": 1.178,
+   "motion": 0.0002,
+   "name_term": 0.3
+  },
+  {
+   "action": "TPose_Bind",
+   "score": 1.2153,
+   "frame": 1.25,
+   "spread_over_h": 0.915,
+   "h_ratio": 1.0,
+   "motion": 0.0,
+   "name_term": 0.3
+  }
+ ],
+ "rest_spread_over_h": 0.915,
+ "figure_forward_detected": [
+  0.0,
+  -1.0
+ ],
+ "figure_scale": 0.27493,
+ "figure_tris": 6352,
+ "pose": {
+  "action": "Idle_Stand_Breathe",
+  "frame": 20.0
+ },
+ "qa_figure_overlaps": [],
+ "qa_ball_through_figure": [],
+ "camera": {
+  "1": {
+   "el": 90.0,
+   "az": -90.0,
+   "dist": 20.0
+  },
+  "24": {
+   "el": 90.0,
+   "az": -90.0,
+   "dist": 20.0
+  },
+  "54": {
+   "el": 65.0,
+   "az": -109.0,
+   "dist": 15.0
+  },
+  "84": {
+   "el": 40.0,
+   "az": -128.0,
+   "dist": 10.0
+  },
+  "100": {
+   "el": 39.8,
+   "az": -127.4,
+   "dist": 9.93
+  },
+  "215": {
+   "el": 34.0,
+   "az": -114.0,
+   "dist": 8.2
+  },
+  "360": {
+   "el": 31.0,
+   "az": -104.0,
+   "dist": 7.2
+  }
+ },
+ "blend": "board3d.blend",
+ "build_seconds": 6.5,
+ "render_seconds": {
+  "1": 42.7,
+  "100": 50.3,
+  "215": 43.2
+ },
+ "render_settings": {
+  "samples": 192,
+  "res": [
+   1280,
+   720
+  ],
+  "threads": 4,
+  "blender": "5.2.3 LTS"
+ }
+}

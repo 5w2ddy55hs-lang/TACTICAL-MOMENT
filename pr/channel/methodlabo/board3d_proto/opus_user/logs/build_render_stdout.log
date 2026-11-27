@@ -1,0 +1,15 @@
+[board3d] WARNING: player GLB not found: /home/user/TACTICAL-MOMENT/3d-match-review-20261119/motion_trial/motion/delivery/TM_H31_Player_Rigged.glb -> using stand-in /home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/standin/TM_STANDIN_Player_Rigged.glb
+18:57:17 | INFO: Data are loaded, start creating Blender stuff
+18:57:17 | INFO: Blender create Mesh node StandinBody
+18:57:17 | INFO: glTF import finished in 0.05s
+[board3d] pose: Idle_Stand_Breathe @ 20.0 (score 0.1851); 5 actions scored
+00:06.896  cycles           | WARNING CUEW initialization failed: Error opening the library
+Info: Saved as "board3d.blend"
+[board3d] saved /home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/board3d.blend
+00:49.622  render           | Saved: '/home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/renders/board3d_f001_top.png'
+[board3d] rendered frame 1 in 42.7 s -> /home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/renders/board3d_f001_top.png
+01:39.911  render           | Saved: '/home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/renders/board3d_f100_oblique.png'
+[board3d] rendered frame 100 in 50.3 s -> /home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/renders/board3d_f100_oblique.png
+02:23.105  render           | Saved: '/home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/renders/board3d_f215_climax.png'
+[board3d] rendered frame 215 in 43.2 s -> /home/user/TACTICAL-MOMENT/pr/channel/methodlabo/board3d_proto/opus_user/renders/board3d_f215_climax.png
+[board3d] done in 142.7 s; warnings: 1
